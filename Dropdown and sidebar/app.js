@@ -3,10 +3,11 @@ const sidebarToggle = document.querySelector("#sidebarToggle");
 const dropdownToggle = document.querySelector("#dropdownToggle");
 const dropdownMenu = document.querySelector("#dropdownMenu");
 
-sidebarToggle.addEventListener('click' , ()=>{
-    sidebar.classList.toggle('hidden')
-})
+function toggleSidebar() {
+    sidebar.classList.toggle("hidden");
+}
 
-dropdownToggle.addEventListener('click' , ()=>{
-    dropdownMenu.classList.toggle('hidden')
-})
+// Dropdown function
+function toggleDropdown() {
+    dropdownMenu.classList.toggle("hidden");
+}
