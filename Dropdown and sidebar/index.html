@@ -1,20 +1,98 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="style.css">
+    <title>Sidebar with Dropdown</title>
   </head>
-  <body>
-    
-    <div class="flex">
-        <div class="hidden" id="sidebar">
-            <div class="menu-item">
-                
-            </div>
-        </div>
+  <body class="min-h-screen bg-slate-100 text-slate-900">
+    <div class="flex min-h-screen">
+      <aside id="sidebar" class="w-64 shrink-0 bg-slate-900 p-5 text-white">
+        <a href="#" class="mb-8 block text-xl font-semibold">My Dashboard</a>
+        <nav aria-label="Main navigation" class="space-y-2">
+          <a
+            href="#"
+            class="block rounded-lg bg-slate-800 px-3 py-2 text-sm font-medium"
+          >
+            Home
+          </a>
 
+          <button
+            id="dropdownToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="dropdownMenu"
+            class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm font-medium hover:bg-slate-800"
+          >
+            <span>Students</span>
+            <svg
+              id="dropdownIcon"
+              class="h-4 w-4 transition-transform"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M5.22 7.22a.75.75 0 0 1 1.06 0L10 10.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 8.28a.75.75 0 0 1 0-1.06Z"
+                clip-rule="evenodd"
+              />
+            </svg>
+          </button>
+
+          <div id="dropdownMenu" class="hidden space-y-1 pl-4">
+            <a
+              href="#"
+              class="block rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-white"
+            >
+              Student list
+            </a>
+            <a
+              href="#"
+              class="block rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-slate-800 hover:text-white"
+            >
+              Add student
+            </a>
+          </div>
+
+          <a
+            href="#"
+            class="block rounded-lg px-3 py-2 text-sm font-medium hover:bg-slate-800"
+          >
+            Settings
+          </a>
+        </nav>
+      </aside>
+
+      <div class="min-w-0 flex-1">
+        <header class="flex items-center gap-4 border-b border-slate-200 bg-white px-6 py-4">
+          <button
+            id="sidebarToggle"
+            type="button"
+            aria-expanded="true"
+            aria-controls="sidebar"
+            aria-label="Hide sidebar"
+            class="rounded-lg p-2 text-slate-600 hover:bg-slate-100"
+          >
+            <svg
+              class="h-5 w-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+          <h1 class="text-xl font-semibold">Dashboard</h1>
+        </header>
+
+        <main class="p-8">
+          <p class="text-slate-600">Your page content goes here.</p>
+        </main>
+      </div>
     </div>
 
     <script src="app.js"></script>
