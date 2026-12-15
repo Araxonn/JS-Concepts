@@ -9,6 +9,7 @@ form.addEventListener("submit", (event) => {
   const gender = document.querySelector('input[name="gender"]:checked');
   const skills = document.querySelectorAll('input[name="skills"]:checked');
   const course = document.querySelector("#course");
+  const textarea = document.querySelector('#textarea').value
 
   const selectedSkills = [];
 
@@ -22,4 +23,6 @@ form.addEventListener("submit", (event) => {
   console.log(gender.value);
   console.log(selectedSkills);
   console.log(course.value);
+  console.log(textarea)
 });
+
