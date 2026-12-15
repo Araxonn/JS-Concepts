@@ -67,3 +67,30 @@ form.addEventListener("submit", (event) => {
   }
 });
 
+username.addEventListener("input", () => {
+  if (username.value.trim().length < 3) {
+    nameError.textContent = "Name must contain at least 3 characters";
+  } else {
+    nameError.textContent = "";
+  }
+});
+
+email.addEventListener("input", () => {
+  if (!emailPattern.test(email)) {
+    emailError.textContent = "Enter a valid email";
+  }
+});
+
+password.addEventListener("input", () => {
+  if (!passwordPattern.test(password)) {
+    passwordError.textContent =
+      "Password needs 8 characters, uppercase, lowercase and a number";
+  }
+});
+
+password.addEventListener("input", () => {
+  if (password !== confirmPassword || confirmPassword === '') {
+    confirmError.textContent =
+      "Passwords do not match";
+  }
+});
