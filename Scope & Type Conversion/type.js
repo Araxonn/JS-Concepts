@@ -27,3 +27,24 @@ console.log(Boolean(1));       // true
 console.log(Boolean(0));       // false
 console.log(Boolean("Hello")); // true
 console.log(Boolean(""));      // false
+
+
+// Implicit Type Conversion
+
+// String + Number = string
+let a = "10";
+let b = 20;
+
+console.log(b + a);
+
+// String - Number = number
+
+let c = "10";
+let d = 5;
+
+console.log(c - d);
+
+// Boolean conversion in arithmetic
+
+console.log(true + 1);  // 2
+console.log(false + 1); // 1
